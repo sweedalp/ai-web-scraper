@@ -1,0 +1,24 @@
+# Web scraping and HTTP requests
+requests==2.31.0
+beautifulsoup4==4.12.3
+lxml==5.1.0
+
+# Azure OpenAI
+openai>=1.30.0
+
+# Content validation and cleaning
+html5lib==1.1
+bleach==6.1.0
+
+# Retry and error handling
+tenacity==8.2.3
+
+# Environment variables
+python-dotenv==1.0.1
+
+# Text processing
+charset-normalizer==3.3.2
+
+# Flask API
+Flask==3.0.0
+Flask-CORS==4.0.0
